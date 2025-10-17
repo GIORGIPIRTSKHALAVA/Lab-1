@@ -1,0 +1,77 @@
+დავალება 1.1
+Plaintext -> D) გახსნილი ტექსტი
+Ciphertext -> A) დაშიფრული ტექსტი
+Encryption -> E) დაშიფვრის პროცესი
+Decryption -> C) განშიფვრის პროცესი
+Key -> B) გასაღები
+დავალება 1.2
+           ბანკის გადარიცხვის დროს მხოლოდ მიმღები შეძლებს თანხის რაოდენობის ნახვას  -> Confidentiality
+           ელფოსტა ვერ შეიცვლება გზაში  ->Integrity
+           ვებსაიტი ადასტურებს bank.ge-ს ნამდვილობას -> Authentication
+           ხელმოწერილი კონტრაქტის უარყოფა ვერ ხერხდება  -> Non-repudiation
+დავალება 2.1
+1.	17 mod 5 = 2
+2.	28 mod 7 = 0
+3.	100 mod 26 = 22
+4.	45 mod 12 = 9
+5.	83 mod 26 = 5
+დავალება 2.2
+       1.W = 22
+       2.K = 10
+       3.19 = T
+       4.23 = X
+ დავალება 2.3
+1.	(H + D) mod 26 = (7 + 3) = 10  -> k
+2.	(T + G) mod 26 = (19 + 6) = 25   -> z
+3.	(X + E) mod 26 = (23 + 4) = 27 → 27 mod 26 = 1  -> B
+დავალება 3.1
+1.HELLO -> KHOOR 
+2.CRYPTO -> FUBSWR 
+3.ZEBRA  ->CHEUD
+დავალება 3.2
+1.DWWDFN  -> ATTACK 
+2.FUBSWRJUDSKB -> CRYPTOGRAPHY 
+3.CRRN -> ZOLL
+დავალება 3.3
+“KEY” 
+Shift=1 -> LFZ
+Shift=5 -> PJD
+Shift=13 -> XR L
+Shift=25 -> JDX
+დავალება 3.4
+LIPPS -> HELLO (shift=4)
+დავალება 3.5
+ATTACK -> FYYFHP -> shift=5
+დავალება 3.6
+The Quick Brown Fox Jumps Over The Lazy Dog
+დავალება 4.1
+1.0⊕0=0
+2.1⊕0=1
+3.1⊕1=0
+4.0⊕1=1
+დავალება 4.2
+1.1010⊕1100=0110
+2.1111⊕0000=1111
+3.1001⊕1001=0000
+დავალება 4.3
+1.laintext=10101010, Key=11110000 
+2.Ciphertext=01011010 -> decrypt  -> 10101010
+დავალება 4.4
+1.H=01001000, Key=11110000 -> 10111000
+2.decrypt -> 01001000
+დავალება 5.1
+CAT + DOG -> FOZ 
+HELLO + KEY -> RIJVS 
+RIJVS - KEY -> HELLO
+დავალება 5.2
+HELLO
+KEY -> KEYKE
+გათვლა:
+H+K=R,E+E=I, L+Y=J,L+K=V,O+E=S
+Ciphertext = RIJVS
+დავალება 5.3
+RIJVS
+KEY -> KEYKE
+გათვლა:
+R−K=H, I−E=E, J−Y=L, V−K=L, S−E=O
+Plaintext = HELLO
